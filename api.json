@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "schema_version": "1.0.0",
-    "last_updated": "2026-02-13",
+    "last_updated": "2026-05-07",
     "repository": "https://github.com/wyrdness/mohan",
     "maintainers": [
       {
@@ -16,72 +16,151 @@
       "content": "CC-BY-4.0"
     }
   },
+
   "phenomenon": {
     "id": "mohan",
     "name": "El Mohán",
-    "aliases": [],
+    "aliases": [
+      { "name": "Mohán", "language": "Spanish", "region": "Colombia" },
+      { "name": "Muan", "language": "Spanish", "region": "Colombia" },
+      { "name": "Moán", "language": "Spanish", "region": "Colombia" },
+      { "name": "Poira", "language": "Spanish", "region": "Cerro del Pacandé, Tolima, Colombia" },
+      { "name": "Mohanes", "language": "Spanish (plural)", "region": "Colombia and parts of South and Central America" }
+    ],
     "category": "ENTITY_SPIRIT",
-    "subcategory": "Unknown",
+    "subcategory": "River spirit / shamanic figure",
     "tags": [
-      "folklore",
-      "mythology"
+      "river-spirit",
+      "colombian-folklore",
+      "indigenous",
+      "pijao",
+      "panche",
+      "magdalena-river",
+      "shamanic"
     ],
     "status": "documented",
     "description": {
-      "summary": "El Mohán (also known as Mohán, Poira, or Moján) is one of Colombia's most iconic and widespread mythological figures—a powerful river spirit who inhabits the waterways, caves, and rocky outcrops of the Andean regions.",
-      "full": "El Mohán (also known as Mohán, Poira, or Moján) is one of Colombia's most iconic and widespread mythological figures—a powerful river spirit who inhabits the waterways, caves, and rocky outcrops of the Andean regions. Particularly prominent in the departments of Tolima and Huila, but known throughout much of Colombia's river systems, El Mohán embodies the untamed forces of nature, the allure and danger of rivers, and the complex relationship between humans and the aquatic environment. Described as a wild, hairy man with extraordinarily long hair and beard, often adorned with golden ornaments, El Mohán is simultaneously a seducer, a guardian, a punisher, and a protector. He is especially associated with women who wash clothes at riverbanks, fishermen who exploit waters irresponsibly, and treasure hunters who seek the legendary gold believed to be hidden in river caves and beneath waterfalls. The legend of El Mohán reflects deep indigenous traditions, particularly from the Pijao and Tolima peoples, blended with colonial-era narratives about hidden treasures and the Catholic church's demonization of indigenous spirits. Today, El Mohán serves as a powerful cultural symbol of environmental protection, reminding communities of the need to respect rivers and natural resources."
+      "summary": "El Mohán is a Colombian folk figure — a hairy, long-bearded river spirit and shamanic ancestor associated with the Magdalena River and the rivers of Tolima and Huila — said to seduce young women, harass fishermen, and guard hidden treasures.",
+      "full": "El Mohán (also Muan, Moán, Mohanes, Poira) is one of the most important figures of Colombian folklore. He is described as a hairy, long-bearded man with long hair, gold teeth, and an ever-lit cigar, sometimes wearing finery and adorned with gold ornaments. The legend has its strongest roots in the Pijao and Panche peoples of central Colombia, in the area historically called Tolima Grande (the modern departments of Tolima and Huila), and the Magdalena River is described as his principal home. In indigenous Tolima-region usage 'mohán' originally referred to shamans and witch-doctors who served as intermediaries between the human community and ancestral spirits or natural forces; under colonial Catholicism the figure was demonised, and in modern folklore he is variously portrayed as a satyr-like being, a forest or barren-land spirit, an old, brawny indigenous man with a terrifying grin, or a hybrid creature with fish-fins on his back and short legs. He is associated with shapeshifting (often into a cat, alligator, or black bear), with the seduction of women washing clothes at riverbanks, with the harassment of fishermen who break rules of restraint, and with treasures hidden in caves and beneath waterfalls. Today El Mohán functions as a cultural symbol of respect for rivers, fish stocks and the natural environment."
     },
     "etymology": {
-      "origin": "Unknown",
-      "meaning": "To be documented",
-      "first_use": "Unknown"
+      "origin": "From indigenous Tolima-region usage where 'mohán' denoted shamans / witch-doctors. 'Poira' is a regional variant associated with Cerro del Pacandé.",
+      "meaning": "Originally 'shaman' or 'witch-doctor' in Tolima-region indigenous usage; later applied to the supernatural figure of the river.",
+      "first_use": "Pre-Columbian indigenous (Pijao / Panche) usage; Spanish-language attestation from the colonial period."
     }
   },
+
   "classification": {
     "taxonomy": {
       "category": "ENTITY_SPIRIT",
-      "type": "Unknown",
-      "subtype": "Unknown",
-      "variant": "Unknown"
+      "type": "River spirit / shamanic figure",
+      "subtype": "Hairy wild-man / nature guardian",
+      "variant": "Colombian (Tolima / Huila / Magdalena)"
     },
-    "related_phenomena": []
+    "related_phenomena": [
+      { "id": "patasola", "name": "Patasola", "relationship": "related", "description": "Other Colombian forest spirit who lures travellers" },
+      { "id": "madremonte", "name": "Madremonte", "relationship": "related", "description": "Colombian guardian spirit of the wild" },
+      { "id": "boto-cor-de-rosa", "name": "Boto Encantado", "relationship": "similar", "description": "Amazonian river-spirit who seduces women, in Brazilian folklore" },
+      { "id": "iara", "name": "Iara", "relationship": "similar", "description": "Brazilian river-spirit who lures men into water" },
+      { "id": "yacuruna", "name": "Yacuruna", "relationship": "similar", "description": "Amazonian Quechua river-spirit" },
+      { "id": "tunda", "name": "La Tunda", "relationship": "related", "description": "Pacific-coast Colombian shape-shifting forest spirit" }
+    ]
   },
+
   "characteristics": {
     "physical": {
-      "features": [],
-      "morphology": "See README.md for detailed physical description"
+      "coloration": ["dark hair", "dark skin"],
+      "features": [
+        { "feature": "Extremely long hair and beard", "description": "Hair and beard often described as reaching the ground", "frequency": "always" },
+        { "feature": "Hirsute body", "description": "Said to be covered in coarse hair", "frequency": "common" },
+        { "feature": "Gold teeth and ornaments", "description": "Frequently depicted with gold teeth, gold jewellery, and adornments", "frequency": "common" },
+        { "feature": "Lit cigar / tobacco", "description": "Often pictured smoking a large, perpetually lit cigar", "frequency": "common" },
+        { "feature": "Fish fins (some accounts)", "description": "Some descriptions give him fish fins on his back and short legs", "frequency": "occasional" }
+      ],
+      "morphology": "Variable: a tall, hirsute, bearded man, or in other accounts a satyr-like or hybrid aquatic creature."
     },
-    "abilities": [],
+    "abilities": [
+      { "ability": "Shapeshifting", "description": "Reportedly transforms into cats, alligators, or black bears", "frequency": "common", "evidence_level": "folklore" },
+      { "ability": "Seduction", "description": "Lures young women, especially those washing clothes at riverbanks, into the water", "frequency": "common", "evidence_level": "folklore" },
+      { "ability": "Control of fish and rivers", "description": "Said to scatter fish, tangle nets, capsize canoes, and disrupt fishing of those who fish disrespectfully", "frequency": "common", "evidence_level": "folklore" },
+      { "ability": "Guardian of treasure", "description": "Holds golden hoards in underwater caves and beneath waterfalls", "frequency": "common", "evidence_level": "folklore" }
+    ],
     "behavior": {
-      "activity_period": "unknown",
-      "disposition": "unknown",
-      "habitat_preference": []
+      "activity_period": "variable",
+      "disposition": "variable",
+      "social_structure": "solitary",
+      "habitat_preference": ["rivers", "river caves", "waterfalls", "rocky outcrops near rivers", "forested riverbanks"],
+      "patterns": [
+        "Punishes fishermen who break customary rules of restraint",
+        "Seduces and abducts young women who wash clothes alone at the river",
+        "Frightens treasure-hunters who seek hidden gold",
+        "Embodies the dangers and bounty of the river"
+      ]
     }
   },
+
   "distribution": {
     "range": {
-      "description": "Unknown",
-      "continents": [],
-      "countries": [],
-      "regions": []
+      "description": "Strongest in the Magdalena River basin and the central Andean Colombian departments of Tolima and Huila. Variants of the figure (Muan, Moan, Poira, Mohanes) appear across Colombia and into other parts of South and Central America.",
+      "continents": ["South America"],
+      "countries": ["Colombia"],
+      "regions": [
+        "Tolima",
+        "Huila",
+        "Magdalena River basin",
+        "Andean Colombia",
+        "Cerro del Pacandé"
+      ]
     },
-    "hotspots": [],
+    "hotspots": [
+      {
+        "name": "Magdalena River",
+        "location": {
+          "description": "Magdalena River basin, central Colombia",
+          "country": "Colombia",
+          "region": "Tolima / Huila / Magdalena basin"
+        },
+        "peak_period": "Pre-Columbian to present",
+        "notes": "Said to be the principal home of El Mohán"
+      },
+      {
+        "name": "Cerro del Pacandé",
+        "location": {
+          "description": "Hill in Tolima",
+          "country": "Colombia",
+          "region": "Tolima"
+        },
+        "peak_period": "Traditional and contemporary",
+        "notes": "Site associated specifically with the Poira variant"
+      }
+    ],
     "temporal": {
       "first_recorded": {
-        "date": "Unknown",
+        "date": "Pre-Columbian",
         "circa": true,
-        "source": "Traditional folklore"
-      }
+        "source": "Pijao and Panche oral tradition"
+      },
+      "peak_activity_periods": [
+        { "period": "Colonial era (16th-18th c.)", "description": "Catholic missionary writings reframe indigenous mohán shamans as demonic figures" },
+        { "period": "20th-21st century", "description": "El Mohán becomes a touchstone of Colombian national folklore, environmental discourse, and tourism" }
+      ]
     }
   },
+
   "history": {
     "origins": {
-      "cultural_roots": "Unknown",
-      "earliest_accounts": "See README.md for historical details",
-      "folklore_connections": "Unknown"
+      "cultural_roots": "Indigenous Pijao and Panche peoples of central Colombia (the historic Tolima Grande). 'Mohán' denoted human shamans or witch-doctors in those communities.",
+      "earliest_accounts": "Pre-Columbian indigenous oral tradition; later Spanish-colonial records reframed the figure within Catholic demonology.",
+      "folklore_connections": "Part of a wider South American river-spirit complex including the Brazilian Boto Encantado and Iara, the Amazonian Yacuruna, and the Pacific-coast Colombian Tunda."
     },
-    "timeline": []
+    "timeline": [
+      { "date": "Pre-Columbian", "event": "Indigenous Pijao and Panche peoples revere mohán shamans as intermediaries with spirits and natural forces", "significance": "Cultural baseline of the figure", "source": "Wikipedia: Mohanes; Botero (1999)" },
+      { "date": "Colonial era", "event": "Spanish colonial Catholicism re-codes mohán shamans as demonic and the figure becomes a folk-supernatural entity rather than a living office", "significance": "Demonisation under colonial religion", "source": "Wikipedia: Mohanes" },
+      { "date": "20th-21st century", "event": "El Mohán becomes a major figure of Colombian national folklore, education, and tourism, often invoked in environmental discourse", "significance": "Modern folklore canonisation", "source": "Colombia Country Brand and folklore commentary" }
+    ],
+    "modern_era": "El Mohán remains widely known across Colombia, taught in schools as part of national folklore and invoked in cultural festivals. In environmental discourse he is increasingly framed as a guardian of rivers and a symbol of the cost of overfishing, river pollution, and disrespect for water sources."
   },
+
   "sightings": {
     "statistics": {
       "total_documented": 0,
@@ -92,35 +171,82 @@
     "notable": [],
     "database_path": "./sightings/"
   },
+
   "evidence": {
     "physical": [],
     "photographic": [],
     "video": [],
     "audio": [],
-    "trace": []
+    "trace": [],
+    "documentary": []
   },
+
   "theories": {
-    "paranormal": [],
+    "paranormal": [
+      {
+        "name": "Indigenous shamanic ancestor",
+        "description": "El Mohán is the supernatural projection of indigenous Pijao / Panche shamans, whose role as intermediaries between humans and spirits has been mythologised over centuries.",
+        "proponents": ["Indigenous oral tradition", "Botero (1999)"],
+        "evidence_cited": ["Use of 'mohán' for human shamans in indigenous Tolima-region tradition", "Continuity of figure across Colombian regions"]
+      }
+    ],
     "scientific": [],
-    "skeptical": []
+    "skeptical": [
+      {
+        "name": "Folkloric / cultural construct",
+        "description": "El Mohán is a folk-religious figure layered from pre-Columbian shamanic categories, colonial Catholic demonology, and modern environmental and national-cultural narratives, rather than a literal entity.",
+        "proponents": ["Academic folklorists"],
+        "evidence_cited": ["Documented historical layering of indigenous and colonial elements", "Use of the figure in moralising and environmental tales"]
+      }
+    ]
   },
+
   "cultural": {
     "folklore": {
-      "traditions": [],
-      "stories": [],
-      "beliefs": "See README.md for cultural context"
+      "traditions": [
+        "Pijao and Panche indigenous traditions of mohán shamans",
+        "Magdalena-basin river-spirit traditions",
+        "Colombian national folklore canon"
+      ],
+      "stories": [
+        "El Mohán seducing women washing clothes at the river",
+        "El Mohán scaring fishermen who fish disrespectfully",
+        "Tales of hidden gold guarded by El Mohán in river caves"
+      ],
+      "beliefs": "El Mohán is treated as both feared and respected: he embodies the danger of the river, but also its bounty and the moral demands it places on people who depend on it."
+    },
+    "indigenous": {
+      "cultures": ["Pijao", "Panche", "other Tolima Grande peoples"],
+      "significance": "In origin a shamanic / ancestral figure of indigenous Tolima Grande peoples, central to their ritual and ecological knowledge.",
+      "sensitivity_note": "The colonial-era and modern folkloric El Mohán is layered on top of an indigenous shamanic tradition; respectful work distinguishes the original Pijao/Panche meanings from later colonial demonisation.",
+      "respect_guidelines": "Consult Pijao and other indigenous Tolima-region cultural authorities; avoid presenting the figure only through colonial-Catholic 'demon' framing; cite indigenous sources where possible."
     },
     "popular_culture": {
-      "literature": [],
+      "literature": [
+        "Realidad mágica a la orilla del río — referenced by Wikipedia (Uribe)",
+        "Folklore commentary in Colombian national-folklore anthologies"
+      ],
       "film_tv": [],
       "games": [],
-      "other": []
+      "other": [
+        "Colombian regional festivals and tourism",
+        "Environmental campaigns invoking El Mohán as a river guardian"
+      ]
     }
   },
+
   "research": {
-    "researchers": [],
+    "researchers": [
+      { "name": "Botero", "affiliation": "Colombian folklore scholarship", "contribution": "Documentation of the Mohán figure across Colombian regions (1999, per Wikipedia)", "period": "1990s" },
+      { "name": "Reichel-Dolmatoff (referenced)", "affiliation": "Colombian / European anthropology", "contribution": "Indigenous Colombian ethnography cited in Wikipedia coverage of Mohanes", "period": "20th century" }
+    ],
     "organizations": [],
-    "ongoing_studies": "None documented"
+    "ongoing_studies": "Folklore, anthropology, and environmental-humanities scholarship in Colombia continue to engage with the Mohán figure."
   },
-  "sources": []
+
+  "sources": [
+    { "id": "wikipedia-mohanes", "type": "website", "title": "Mohan (legendary)", "publication": "Wikipedia (article 'Mohanes')", "url": "https://en.wikipedia.org/wiki/Mohanes", "accessed": "2026-05-07" },
+    { "id": "wikipedia-colombian-folklore", "type": "website", "title": "Colombian folklore", "publication": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Colombian_folklore", "accessed": "2026-05-07" },
+    { "id": "colombia-country-brand-myths", "type": "website", "title": "Colombia's myths and legends", "publication": "Colombia Country Brand (colombia.co)", "url": "https://colombia.co/en/colombia-country/history/colombias-myths-legends", "accessed": "2026-05-07" }
+  ]
 }
